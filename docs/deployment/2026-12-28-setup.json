@@ -1,0 +1,17 @@
+{
+  "status": "configuration_prepared",
+  "canonical_audit": "https://github.com/Bonde-Technologies/Bonde-Backend/blob/main/docs/deployment/README.md",
+  "date": "2026-12-28",
+  "project": {
+    "name": "bonde-admin",
+    "kind": "web",
+    "id": "prj_hedpKjEYXRAcHFZQ5rFS6ZduTeKd",
+    "orgId": "team_yBTo0AqiVHvRrAQk547X1bgT",
+    "stagingDomain": "staging-admin.usebonde.com",
+    "repository": "Bonde-Technologies/Bonde-Admin"
+  },
+  "original_repository": "pappycoder/Bonde-Admin",
+  "mobile_signing_distribution": "deferred",
+  "publication": "public Bonde copy; original visibility unchanged",
+  "web_form": null
+}
